@@ -1,0 +1,37 @@
+# Keyword Index: README.md
+
+**File**: `scripts/process_zip/README.md`
+**Documentation**: [README_docs.md](README_docs.md)
+
+## Keywords (A-Z)
+
+
+### C
+
+- **`custom_metadata`** - Identifier - [📄 View in docs](README_docs.md)
+
+### E
+
+- **`extract_metadata`** - Identifier - [📄 View in docs](README_docs.md)
+- **`extract_metadata_from_document`** - Identifier - [📄 View in docs](README_docs.md)
+
+### F
+
+- **`file_dump`** - Identifier - [📄 View in docs](README_docs.md)
+
+### J
+
+- **`JSON`** - Identifier - [📄 View in docs](README_docs.md)
+
+### P
+
+- **`pii_detection`** - Identifier - [📄 View in docs](README_docs.md)
+- **`process_zip`** - Identifier - [📄 View in docs](README_docs.md)
+
+### S
+
+- **`screen_for_pii`** - Identifier - [📄 View in docs](README_docs.md)
+- **`screen_text_for_pii`** - Identifier - [📄 View in docs](README_docs.md)
+
+---
+*9 keywords extracted*
